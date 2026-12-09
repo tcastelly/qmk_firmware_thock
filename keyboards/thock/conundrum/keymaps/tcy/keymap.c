@@ -21,7 +21,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
       TD(TD_TAB), KC_Q,     KC_W,          KC_E,        KC_R,        KC_T,    KC_Y,    KC_U,    KC_I,        TD(TD_O),   TD(TD_P),    TD(TD_BSPC),
       TD(TD_ESC), TD(TD_A), KC_S,          KC_D,        KC_F,        KC_G,    KC_H,    KC_J,    KC_K,        TD(TD_L),   TD(TD_SCLN), KC_QUOT,
       KC_LSFT,    KC_Z,     KC_X,          KC_C,        KC_V,        KC_B,    KC_N,    KC_M,    KC_COMM,     KC_DOT,     KC_SLSH,     TD(TD_ENT),
-      KC_LCTL,    NUM_PADS, ACCENTS_RALT,  KC_LCTL,     TD(TD_LALT), LOWER,   KC_SPC,  RAISE,   TD(TD_RALT), KC_DOWN,    KC_UP,       KC_RGHT
+      KC_LCTL,    MO(_NUM_PADS), TD(TD_RALT), KC_LCTL,     TD(TD_LALT), LOWER,   KC_SPC,  RAISE,   TD(TD_RALT), KC_DOWN,    KC_UP,       KC_RGHT
   ),
 
    // remove tapdance and move spacebar
@@ -29,7 +29,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
       KC_TAB,    KC_Q,     KC_W,          KC_E,    KC_R,    KC_T,    KC_Y,    KC_U,    KC_I,    KC_O,        KC_P,       KC_BSPC,
       KC_ESC,    KC_A,     KC_S,          KC_D,    KC_F,    KC_G,    KC_H,    KC_J,    KC_K,    KC_L,        KC_SCLN,    KC_QUOT,
       KC_LSFT,   KC_Z,     KC_X,          KC_C,    KC_V,    KC_B,    KC_N,    KC_M,    KC_COMM, KC_DOT,      KC_SLSH,    KC_ENT,
-      KC_LCTL,   NUM_PADS, KC_LGUI,       KC_LCTL, KC_SPC,  RAISE,   KC_SPC,  LOWER,   KC_LEFT, KC_DOWN,     KC_UP,      KC_RGHT
+      KC_LCTL,   MO(_NUM_PADS), KC_LGUI,       KC_LCTL, KC_SPC,  RAISE,   KC_SPC,  LOWER,   KC_LEFT, KC_DOWN,     KC_UP,      KC_RGHT
   ),
 
   [_LOWER] = LAYOUT_grid(
